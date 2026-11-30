@@ -1,0 +1,43 @@
+{
+  "orders": {
+    "5521": {
+      "customer": "Srinivas Dande",
+      "item": "Bluetooth headphones",
+      "amount": 2499,
+      "status": "shipped",
+      "tracking_id": "TRK-889",
+      "due_date": "2026-09-27"
+    },
+    "5522": {
+      "customer": "Alok Kumar",
+      "item": "Phone case",
+      "amount": 499,
+      "status": "shipped",
+      "tracking_id": "TRK-890",
+      "due_date": "2026-09-30"
+    },
+    "5523": {
+      "customer": "Manish Kumar",
+      "item": "Smart watch",
+      "amount": 3999,
+      "status": "shipped",
+      "tracking_id": "TRK-891",
+      "due_date": "2026-09-29"
+    }
+  },
+  "shipments": {
+    "TRK-889": {
+      "status": "lost_in_transit",
+      "last_seen": "Nagpur hub, 2026-09-24"
+    },
+    "TRK-890": {
+      "status": "out_for_delivery",
+      "expected": "today by 8 PM"
+    },
+    "TRK-891": {
+      "status": "delayed",
+      "new_delivery_date": "2026-10-03",
+      "reason": "heavy rain at the sorting centre"
+    }
+  }
+}

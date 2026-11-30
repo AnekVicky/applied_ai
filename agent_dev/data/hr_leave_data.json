@@ -1,0 +1,33 @@
+{
+  "employees": {
+    "E101": {
+      "name": "Srinivas Dande",
+      "department": "Engineering",
+      "leave_balance": {
+        "casual": 3,
+        "earned": 10
+      }
+    },
+    "E102": {
+      "name": "Manish Kumar",
+      "department": "Finance",
+      "leave_balance": {
+        "casual": 6,
+        "earned": 4
+      }
+    },
+    "E103": {
+      "name": "Alok Kumar",
+      "department": "Sales",
+      "leave_balance": {
+        "casual": 1,
+        "earned": 15
+      }
+    }
+  },
+  "company_holidays": {
+    "2026-10-02": "Gandhi Jayanti",
+    "2026-10-20": "Dussehra",
+    "2026-12-25": "Christmas"
+  }
+}
